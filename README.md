@@ -18,4 +18,4 @@ python -m unittest -v
 ## Services this demonstrates
 Python automation, API integration patterns, data cleanup, security-minded logging/input handling, and documented, tested delivery.
 
-Contact: jbiougra@gmail.com · Morocco (remote)
+Contact: empiredistribution01@gmail.com · Morocco (remote)
